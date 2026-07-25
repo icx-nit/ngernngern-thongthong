@@ -15,4 +15,12 @@ export default [
     to: { name: 'user-page' },
     icon: { icon: 'ri-user-3-line' },
   },
+  {
+    heading: 'การเงิน',
+  },
+  {
+    title: 'รายรับรายจ่าย',
+    to: { name: 'transaction-page' },
+    icon: { icon: 'ri-wallet-3-line' },
+  },
 ]
